@@ -1,7 +1,9 @@
 # Photo Classifier — Windows 桌面照片分類應用
 
+AI photo organizer for Windows: descriptions, tags, face groups and search. Free for personal, non-commercial use. The source code is not public.
+
 > AI 驅動的本機照片管理工具：自動描述、智能標籤、人臉聚類、地點識別、語意搜尋。
-> 完全離線運行（除 LLM API 呼叫外），照片資料不離開您的電腦。
+> 原圖和資料庫只存於本機。執行 AI 描述和標籤時，會把縮圖傳送給您設定的 LLM 供應商。
 
 ## 下載
 
@@ -55,7 +57,7 @@
 
 ## 贊助支持
 
-呢個工具免費開源，由業餘時間維護更新。如果幫到你，歡迎請我飲杯咖啡 ☕，畀啲動力我繼續更新 🙏
+本工具可免費作個人、非商業用途，原始碼不公開，由業餘時間維護。如果幫到你，歡迎請我飲杯咖啡 ☕，畀啲動力我繼續更新 🙏
 
 **PayMe 一掃即過數：**
 
